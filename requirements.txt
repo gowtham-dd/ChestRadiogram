@@ -1,0 +1,15 @@
+# ── Web framework ─────────────────────────
+flask
+werkzeug
+
+# ── ML / CV ───────────────────────────────
+tensorflow          # includes keras
+opencv-python       # cv2
+numpy
+scikit-learn        # for PCA (joblib.load)
+xgboost
+joblib
+
+# ── LLM / Voice ───────────────────────────
+groq
+requests            # Deepgram REST calls (http_requests)
